@@ -12,7 +12,7 @@
 - 🌱 Skilled in building **ETL pipelines**, full-stack web applications, geospatial data integration, and cloud-native solutions.
 - 🤝 Open to collaborate on **Software Engineering**, **Full Stack / Backend Development**, **Cloud Integration**, & **AI / Data Science** projects.
 - 💬 Ask me about **Python**, **TypeScript/JavaScript**, **FastAPI / Nest.js / Next.js**, **Oracle Integration Cloud**, **Databases (SQL/PostgreSQL/MongoDB)**, or **AI & Data Analytics**.
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/luisariass) or by email at **marrugoariasluisdaniel8@gmail.com**.
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/luisariass), explore my [Portfolio](https://portafolio-ariasl.vercel.app/), or email me at **marrugoariasluisdaniel8@gmail.com**.
 
 ---
 
@@ -39,9 +39,9 @@
 
 ## 🌐 Connect with Me
 
-| [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="28"/>](https://www.linkedin.com/in/luisariass) | [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="28"/>](mailto:marrugoariasluisdaniel8@gmail.com) |
-|:---:|:---:|
-| [**LinkedIn**](https://www.linkedin.com/in/luisariass) <br> luisariass | **Gmail** <br> marrugoariasluisdaniel8@gmail.com | **Gmail** <br> marrugoariasluisdaniel8@gmail.com |
+| [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="28"/>](https://www.linkedin.com/in/luisariass) | [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="28"/>](mailto:marrugoariasluisdaniel8@gmail.com) | [<img src="https://img.icons8.com/fluency/48/domain.png" width="28"/>](https://portafolio-ariasl.vercel.app/) |
+|:---:|:---:|:---:|
+| [**LinkedIn**](https://www.linkedin.com/in/luisariass)| **marrugoariasluisdaniel8@gmail.com** | [**Portfolio**](https://portafolio-ariasl.vercel.app/)|
 
 ---
 
